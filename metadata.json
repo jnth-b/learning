@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Personal ad-free, subscription-free music player for local audio files and YouTube links with synced lyrics, graphic EQ, sleep timer, and portable backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
